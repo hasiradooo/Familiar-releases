@@ -6,21 +6,22 @@ This repository hosts official Windows downloads and release notes for [Familiar
 
 ## Getting started
 
-Run **Familiar-Setup.exe** to choose where to install Familiar and where to store local data. Setup installs for your Windows account and offers an optional desktop shortcut.
+Run **Familiar-Setup.exe** and choose who can use Familiar.
 
-Keep the suggested data folder to reuse existing preferences, window position and inbox state. Choosing another folder leaves existing files in place. Uninstalling keeps your data. Saved sign-ins stay in Windows Credential Manager.
+- **All users** is recommended for a shared PC. Setup defaults to Program Files. Each Windows account has its own data. Windows asks for administrator approval to install and update the app.
+- **Install for me only** lets you choose the app and data folders. Keep the suggested data folder to reuse your preferences, window position and inbox state. Updates do not require administrator approval in a writable folder.
 
-To skip installation, save **Familiar.exe** in a folder you can write to and open it. Both downloads use the same local settings for your Windows account.
+To run Familiar without installing it, save **Familiar.exe** in a folder you can write to. Uninstalling Familiar keeps your local data. Saved sign-ins stay in Windows Credential Manager.
+
+Both downloads are unsigned. Windows may show an unknown publisher warning. The [release notes](https://github.com/hasiradooo/Familiar-releases/releases/latest) include SHA-256 checksums for both files.
 
 Familiar is in closed beta. Registration requires an invitation.
 
 ## Updating
 
-Starting with v0.2.0, Familiar checks GitHub for a newer stable release at launch. You can also use **Settings → About Familiar → Check for updates**.
+**From v0.2.2 onward**, Familiar checks GitHub when you open the app and while you work. It downloads new releases in the background and checks the file size and SHA-256 digest. When **Update ready** appears, save your work and choose **Restart now**. For a shared installation, choose **Install and restart** and approve the Windows prompt. You can also update later from **Settings → About Familiar**.
 
-Choose **Download and update** to install an available version. Familiar checks the file size and SHA-256 digest before replacing the executable. It keeps a backup in the same folder. Close and reopen Familiar when the update finishes.
-
-For a manual update, close Familiar and replace your existing executable with the latest download.
+**Using v0.2.0 or v0.2.1?** Go to **Settings → About Familiar → Check for updates**. Choose **Download and update**. Once you see **Update installed**, close and reopen Familiar. This keeps your current installation folder.
 
 ## Feedback
 
