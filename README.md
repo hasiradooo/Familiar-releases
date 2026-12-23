@@ -1,12 +1,18 @@
 # Familiar for Windows
 
-[Download Familiar.exe for Windows x64](https://github.com/hasiradooo/Familiar-releases/releases/latest/download/Familiar.exe) · [Release notes](https://github.com/hasiradooo/Familiar-releases/releases/latest)
+[Download Familiar Setup for Windows x64](https://github.com/hasiradooo/Familiar-releases/releases/latest/download/Familiar-Setup.exe) · [Portable executable](https://github.com/hasiradooo/Familiar-releases/releases/latest/download/Familiar.exe) · [Release notes](https://github.com/hasiradooo/Familiar-releases/releases/latest)
 
 This repository hosts official Windows downloads and release notes for [Familiar](https://familiar.art).
 
 ## Getting started
 
-Save **Familiar.exe** in a folder you can write to, then open it. Familiar is in closed beta. Registration requires an invitation.
+Run **Familiar-Setup.exe** to choose where to install Familiar and where to store local data. Setup installs for your Windows account and offers an optional desktop shortcut.
+
+Keep the suggested data folder to reuse existing preferences, window position and inbox state. Choosing another folder leaves existing files in place. Uninstalling keeps your data. Saved sign-ins stay in Windows Credential Manager.
+
+To skip installation, save **Familiar.exe** in a folder you can write to and open it. Both downloads use the same local settings for your Windows account.
+
+Familiar is in closed beta. Registration requires an invitation.
 
 ## Updating
 
